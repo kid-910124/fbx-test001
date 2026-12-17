@@ -1,0 +1,19 @@
+{
+  "repositories": [
+    {
+      "name": "freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "description": "Learn to code with free, interactive lessons and projects."
+    },
+    {
+      "name": "The Odin Project",
+      "url": "https://github.com/TheOdinProject/curriculum",
+      "description": "An open-source curriculum for learning web development."
+    },
+    {
+      "name": "Git",
+      "url": "https://github.com/git/git",
+      "description": "The fast, distributed version control system."
+    }
+  ]
+}
